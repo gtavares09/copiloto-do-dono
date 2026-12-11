@@ -1,6 +1,6 @@
 # Copiloto do Dono
 
-[![CI](https://github.com/Tavares03/copiloto-do-dono/actions/workflows/ci.yml/badge.svg)](https://github.com/Tavares03/copiloto-do-dono/actions/workflows/ci.yml)
+[![CI](https://github.com/gtavares09/copiloto-do-dono/actions/workflows/ci.yml/badge.svg)](https://github.com/gtavares09/copiloto-do-dono/actions/workflows/ci.yml)
 ![Python 3.12](https://img.shields.io/badge/python-3.12-blue)
 ![Custo](https://img.shields.io/badge/custo-R%24%200-brightgreen)
 
